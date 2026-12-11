@@ -1,0 +1,27 @@
+EGEO LOGÍSTICA — VERSÃO INSTALÁVEL (PWA)
+
+O QUE FOI PREPARADO
+- Manifesto da aplicação (manifest.webmanifest)
+- Service worker (service-worker.js)
+- Ícones gerados a partir do logótipo EGEO fornecido
+- Metadados para instalação em iPhone/iPad
+- Botão de instalação na página inicial
+- Cache dos ficheiros principais do portal para abertura básica sem ligação
+
+COMO PUBLICAR
+1. Descompactar este ZIP.
+2. Enviar TODO o conteúdo da pasta SITE_LOGISTICA_CHAMUSCA-main para o repositório GitHub
+   SITE_LOGISTICA_CHAMUSCA, mantendo as pastas css, js e assets e os ficheiros na raiz.
+3. Fazer commit/push para o ramo publicado pelo GitHub Pages (normalmente main).
+4. Aguardar a publicação e abrir:
+   https://lfrancisco1976.github.io/SITE_LOGISTICA_CHAMUSCA/
+
+INSTALAÇÃO
+- Android: abrir a página no Chrome e tocar em “Instalar aplicação” (ou menu ⋮ > Instalar aplicação).
+- iPhone: abrir a página no Safari > Partilhar > Adicionar ao ecrã principal.
+
+NOTAS IMPORTANTES
+- O portal continua a usar os mesmos endereços e serviços externos já existentes.
+- Formulários Google Apps Script, planeamento externo e outras páginas online precisam de Internet.
+- O cache offline guarda os ficheiros do portal; não torna os serviços Google ou páginas externas disponíveis offline.
+- Quando houver alterações futuras ao portal, atualizar CACHE_NAME no service-worker.js (por exemplo v2) para forçar a renovação da cache.

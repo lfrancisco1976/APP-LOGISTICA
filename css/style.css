@@ -1,0 +1,225 @@
+/* Definição de Cores Modernas */
+:root {
+    --bg-color: #f5f7fa;
+    --card-bg: #ffffff;
+    --primary: #0f4c81;     /* Azul Corporativo Escuro */
+    --accent: #00b0ff;      /* Azul Claro Elétrico para efeitos */
+    --btn-hover: #2ecc71;   /* Verde para indicar ação concluída */
+    --text-main: #2c3e50;
+    --text-muted: #7f8c8d;
+    --transition: all 0.25s ease-in-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Navbar Fluida */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary);
+    padding: 0.9rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.navbar .logo {
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Menu Hambúrguer Oculto no Desktop */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 6px;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    width: 24px;
+    background-color: #fff;
+    margin: 4px 0;
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+/* Layout Principal */
+.container {
+    max-width: 1250px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.hero h1 {
+    font-size: 2.3rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.hero p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+/* Grid de Cartões Dinâmica */
+.grid-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1.8rem;
+}
+
+/* Design Individual de Cada Link/Cartão */
+.card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--text-main);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 76, 129, 0.1);
+    border-color: rgba(15, 76, 129, 0.12);
+}
+
+.card .icon {
+    font-size: 2.3rem;
+    color: var(--primary);
+    margin-bottom: 1.1rem;
+    transition: var(--transition);
+}
+
+.card:hover .icon {
+    color: var(--accent);
+}
+
+.card h3 {
+    margin-bottom: 0.6rem;
+    font-size: 1.25rem;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    flex-grow: 1;
+    margin-bottom: 1.6rem;
+}
+
+/* Texto de Ação Inferior */
+.btn-ver {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: var(--transition);
+}
+
+.card:hover .btn-ver {
+    color: var(--btn-hover);
+}
+
+/* Animação das Linhas do Menu Mobile */
+.menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
+.menu-toggle.is-active .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.is-active .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Otimizações Específicas para Telemóveis/Tablets */
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        padding: 0.9rem 1.2rem;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 57px;
+        left: 0;
+        background-color: var(--primary);
+        padding: 1rem 1.2rem;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+        gap: 4px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+}

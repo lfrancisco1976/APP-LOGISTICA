@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGEO Logística - Portal</title>
+    <meta name="theme-color" content="#173b70">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="EGEO Logística">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Ícones modernos (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+.pwa-install-wrap {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    max-width: min(340px, calc(100vw - 32px));
+    text-align: right;
+}
+.pwa-install-btn {
+    border: 0;
+    border-radius: 999px;
+    padding: 13px 18px;
+    background: #173b70;
+    color: #fff;
+    font: 600 14px/1.2 inherit;
+    box-shadow: 0 5px 18px rgba(0,0,0,.22);
+    cursor: pointer;
+}
+.pwa-install-btn i { margin-right: 7px; }
+.pwa-install-help {
+    display: none;
+    margin: 8px 0 0;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #fff;
+    color: #263445;
+    box-shadow: 0 3px 14px rgba(0,0,0,.16);
+    font: 13px/1.45 Arial, sans-serif;
+    text-align: left;
+}
+.pwa-install-help.visible { display: block; }
+@media (display-mode: standalone) {
+    .pwa-install-wrap { display: none !important; }
+}
+</style>
+
+</head>
+<body>
+
+    <!-- Barra de Navegação Superior -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-truck-fast"></i> <span>EGEO LOG</span>
+        </div>
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="https://script.google.com/macros/s/AKfycbyLQzzTlHEViQP5X2bYWOnzIhwxqU705R1dmaAK81Zvnnj3vsTiNvL80Lgo9dGkFwEz/exec" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-id-card"></i> Registo Giro</a>
+            <a href="https://lfrancisco1976.github.io/planeamento_meios_egeo/view.html" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-days"></i> Planeamento</a>
+            <a href="https://lfrancisco1976.github.io/SITE_LOGISTICA_CHAMUSCA/dashboard.html" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+            <a href="https://lfrancisco1976.github.io/consultagiros26" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-clock-rotate-left"></i> Serviços</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+        <section class="hero">
+            <h1>Portal de Logística</h1>
+            <p>Aceda rapidamente a todas as ferramentas e formulários operacionais.</p>
+        </section>
+
+        <!-- Grid de Cartões Modernos (Responsivo) -->
+        <div class="grid-links">
+            
+            
+            
+               <!-- CALENDÁRIO GIROS  CONSULTA/REGISTO -->
+            <a href="https://script.google.com/macros/s/AKfycbwC3J000abwFPUNXbnkIDwGDwmyNRgQybH-XAg9T6pqbM9JTi6YTc_aowlYOANBcTp3/exec" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-id-card icon"></i>
+                <h3>CALENDÁRIO GIROS  CONSULTA/REGISTO</h3>
+                <p>Podes consultar os dias já com registo do giro efetuado + consultar os serviços executados ou efetuar novo registo de giro.</p>
+                <span class="btn-ver">Abrir Aplicação <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            
+            <!-- PLANEAMENTO -->
+            <a href="https://lfrancisco1976.github.io/planeamento_meios_egeo/view.html" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-calendar-days icon"></i>
+                <h3>Planeamento</h3>
+                <p>Consulta do planeamento de meios, rotas operacionais e distribuição de serviços.</p>
+                <span class="btn-ver">Consultar Escala <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            
+            <!-- REGISTO GIRO -->
+            <a href="https://script.google.com/macros/s/AKfycbyLQzzTlHEViQP5X2bYWOnzIhwxqU705R1dmaAK81Zvnnj3vsTiNvL80Lgo9dGkFwEz/exec" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-id-card icon"></i>
+                <h3>Registo Giro</h3>
+                <p>Introdução de dados diários de serviço, quilometragem e consumo para motoristas.</p>
+                <span class="btn-ver">Abrir Aplicação <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            
+            <!-- DASHBOARD -->
+            <a href="https://lfrancisco1976.github.io/SITE_LOGISTICA_CHAMUSCA/dashboard.html" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-chart-pie icon"></i>
+                <h3>Dashboard</h3>
+                <p>Painel de controlo analítico e visualização de indicadores de logística.</p>
+                <span class="btn-ver">Ver Indicadores <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <!-- SERVIÇOS REALIZADOS -->
+            <a href="https://lfrancisco1976.github.io/consultagiros26" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-clock-rotate-left icon"></i>
+                <h3>Serviços Realizados</h3>
+                <p>Consulta detalhada do histórico de giros e registos efetuados pela frota.</p>
+                <span class="btn-ver">Consultar Histórico <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <!-- IMP 094 - VERIF. EQUIPAMENTOS -->
+            <a href="https://script.google.com/macros/s/AKfycbyaoGx_xUvnFi4rLAtbYSLjI2D2vB3oUbISHwLkFXqv55hNpqbGWpo7GFK8EmeCEm3E/exec" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-clipboard-check icon"></i>
+                <h3>IMP 094 - Verif. Equipamentos</h3>
+                <p>Formulário digital para a listagem de verificação e inspeção técnica de viaturas.</p>
+                <span class="btn-ver">Preencher IMP 094 <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <!-- FÉRIAS -->
+            <a href="https://lfrancisco1976.github.io/SITE_LOGISTICA_CHAMUSCA/ferias.html" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-umbrella-beach icon"></i>
+                <h3>Férias</h3>
+                <p>Consulta do mapa de férias da equipa e agendamento de dias de descanso.</p>
+                <span class="btn-ver">Ver Calendário <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <!-- MOVIMENTAÇÃO CONTENTORES -->
+            <a href="https://script.google.com/macros/s/AKfycbxM3hU2e6E_NGbMO2POufau6coI5eCl_1r-P9ej-GtAVBo4QNJYsKw2i32jdE99o36E7g/exec" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-boxes-stacked icon"></i>
+                <h3>Movimentação Contentores</h3>
+                <p>Registo e controlo de fluxos, entradas, saídas e posições de contentores.</p>
+                <span class="btn-ver">Registar Fluxo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <!-- LOCALIZAÇÃO CONTENTORES -->
+            <a href="https://script.google.com/macros/s/AKfycbxM3hU2e6E_NGbMO2POufau6coI5eCl_1r-P9ej-GtAVBo4QNJYsKw2i32jdE99o36E7g/exec?vista=loc" target="_blank" rel="noopener noreferrer" class="card">
+                <i class="fa-solid fa-location-dot icon"></i>
+                <h3>LOCALIZAÇÃO CONTENTORES</h3>
+                <p>Localização e posições de contentores.</p>
+                <span class="btn-ver">Visualizar<i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+        </div>
+    </main>
+
+
+    <div id="pwa-install-wrap" class="pwa-install-wrap" hidden>
+        <button id="pwa-install" class="pwa-install-btn" type="button">
+            <i class="fa-solid fa-download"></i> Instalar aplicação
+        </button>
+        <p id="pwa-install-help" class="pwa-install-help" aria-live="polite"></p>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
